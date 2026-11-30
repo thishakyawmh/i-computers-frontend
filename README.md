@@ -1,24 +1,37 @@
-Demo Admin credentials:
- email : icmadmin@gmail.com
- password : admin@123
+# I Computers — Frontend
 
-Demo User credentials:
- email : icmuser@gmail.com
- password: user@123
+React frontend for the I Computers web application.
 
-# React + Vite
+## Tech stack
+- React 19
+- Vite
+- React Router
+- Tailwind CSS
+- Axios
+- Supabase client
+- Google OAuth integration
+- React Hot Toast
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## Getting started
+Requires Node.js and npm.
 
-Currently, two official plugins are available:
+```bash
+npm install
+npm run dev
+```
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Available scripts
+```bash
+npm run build
+npm run preview
+npm run lint
+```
 
-## React Compiler
+## Backend integration
+The frontend is designed to work with the companion I Computers backend. Configure API endpoints and public client settings using the variable names referenced by the source code.
 
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Authentication and demo accounts
+Do not publish reusable demo credentials in this README. If test accounts are required, create disposable accounts in a controlled test environment and rotate any credentials that have previously been exposed in repository history.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Security
+Never put private API keys, service-role keys, JWT secrets or OAuth client secrets in client-side environment variables. Values bundled into a Vite frontend must be treated as public.
